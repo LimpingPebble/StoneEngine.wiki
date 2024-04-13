@@ -2,4 +2,29 @@
 
 ## First meeting 13/04/2024
 
-mise en place des modules
+> Rencontre en Paulf1 Samedi 10h
+
+- rbourgeat/krolhm = [Raphaël Bourgeat](https://github.com/rbourgeat)
+- shazway/telli = [Telli](https://github.com/Shazway)
+- teyber = [Ghali Boucetta](https://github.com/PatateDu609)
+- amasson = [Arthur Masson](http://github.com/amasson42)
+
+
+Game engine Unity -> Ok pour tout le monde
+
+Projet en C++ 20
+Library graphic = Vulkan
+On utilise des shared pointers pour tout les objects de notre moteur et de tout les modules.
+
+Utilisation de cmake pour le package management
+teyber s'occupe du cmake et du makefile
+
+Organisation par plusieurs modules :
+- Scene
+- Graphic (Vulkan)
+- Window (Glfw)
+- Log (Boost)
+- Widgets
+- Physic
+- Sound
+- Gameplay
