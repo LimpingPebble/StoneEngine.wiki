@@ -1,11 +1,19 @@
 # Log
 
 Dependencies:
-- Boost
+- Boost (or not)
 
 Manage logs system.
 
 Is mostly used by other modules
+
+# Core
+
+Dependencies:
+- Log
+
+Define core definitions of objects.
+Super classes that are used by all scene elements and that contains proxy tools for networking
 
 
 # Scene
