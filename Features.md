@@ -26,6 +26,12 @@ This page is serving as a list of features that it should have.
   - [ ] Blending : Mix blending between multiple animations
   - [ ] State Machine : State machine that blend animations according to programmable states
 
+# Extra
+
+- [ ] Physic : Reaction with body collision in the scene
+- [ ] Sound : Playable sound in background or in 3D
+- [ ] Network : Network communication with proxy elements mirroring remote elements from a server
+
 # Future
 
 - [ ] KHR extensions : handle multiple file extensions [https://wanna.helpjuice.com/khr-extensions](https://wanna.helpjuice.com/khr-extensions)
