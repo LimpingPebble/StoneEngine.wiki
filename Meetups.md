@@ -28,3 +28,19 @@ Organisation par plusieurs modules :
 - Physic
 - Sound
 - Gameplay
+
+## Meeting 20/04/2024
+
+Explication de l'utilisation des elements d'une scene
+
+Continuation sur Metal pour etre sur de creer un module de scene independant du render engine
+
+Rename module Graphic -> Render
+Should rename stone-engine -> Engine
+Should rename each/module -> each/Module
+
+Le module window est responsable de la creation de chaque parties et de la render loop
+
+std::forward to create constructors with dynamic parameters
+
+test unitaires dans each/Module/test
