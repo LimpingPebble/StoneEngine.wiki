@@ -44,3 +44,16 @@ Le module window est responsable de la creation de chaque parties et de la rende
 std::forward to create constructors with dynamic parameters
 
 test unitaires dans each/Module/test
+
+## Meeting a deux 05/04/2024
+
+Utilisation de boost dans le module log pour toutes les fonctionnalites.
+Et dans plusieurs modules pour des gains de performances.
+
+- Script de pre processing d'assets
+
+- Preparations de benchmarks pour plusieurs elements (Ref // TODO: Benchmark)
+
+- DispatchQueue permet d'executer du code sur une thread connu (la main thread)
+
+- L'arbre de node ne doit se modifier que sur la main thread
